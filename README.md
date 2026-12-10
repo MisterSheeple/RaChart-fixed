@@ -1,3 +1,7 @@
+# This is a version of the RaChart user script which fixes missing dependencies that prevent the script from being used today.
+
+## -- Original readme below --
+
 ## Introduction
 
 This repository will hold everything related to bundle threads in [SteamGifts](https://www.steamgifts.com) and the known as *RaChart* layout that I worked/I am working on. Please note that this is all work in progress.
