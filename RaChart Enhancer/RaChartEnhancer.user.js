@@ -1070,7 +1070,7 @@ function injectDialog() {
 	dlgBody.children[35].style.float = "right";
 	dlgBody.children[35].style.marginTop = "-2px";
 	dlgBody.children[35].appendChild(document.createElement('a'));
-	dlgBody.children[35].children[0].href = "https://www.steamgifts.com/discussion/riOvr/";
+	dlgBody.children[35].children[0].href = "https://www.steamgifts.com/discussion/H84l9/userscript-rachart-enhancer-fixed";
 	dlgBody.children[35].children[0].style.color = "#FFFFFF";
 	dlgBody.children[35].children[0].style.fontSize = "20px";
 	dlgBody.children[35].children[0].style.fontStyle = "italic";
