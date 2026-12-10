@@ -5,7 +5,7 @@
 // @version		0.41.0
 // @downloadURL	https://github.com/MisterSheeple/RaChart-fixed/raw/master/RaChart%20Enhancer/RaChartEnhancer.user.js
 // @updateURL	https://github.com/MisterSheeple/RaChart-fixed/raw/master/RaChart%20Enhancer/RaChartEnhancer.meta.js
-// @supportURL	https://www.steamgifts.com/discussion/riOvr/
+// @supportURL	https://www.steamgifts.com/discussion/H84l9/userscript-rachart-enhancer-fixed
 // @namespace	MisterSheeple
 // @match		https://www.steamgifts.com/*
 // @grant		GM_xmlhttpRequest
